@@ -1,0 +1,128 @@
+{
+  "dataset_profile": {
+    "source_rows": 5572,
+    "empty_messages": 0,
+    "rows_in_exact_duplicate_groups": 684,
+    "extra_duplicate_rows_removed": 403,
+    "class_counts_original": {
+      "ham": 4825,
+      "spam": 747
+    },
+    "duplicate_text_conflicting_label_groups": 0,
+    "rows_after_deduplication": 5169,
+    "class_counts_after_deduplication": {
+      "ham": 4516,
+      "spam": 653
+    }
+  },
+  "message_length_summary": {
+    "ham": {
+      "mean": 70.91,
+      "median": 53.0,
+      "count": 4516
+    },
+    "spam": {
+      "mean": 137.7,
+      "median": 148.0,
+      "count": 653
+    }
+  },
+  "train_rows": 4135,
+  "test_rows": 1034,
+  "cross_validation": {
+    "dummy_most_frequent": {
+      "accuracy": {
+        "mean": 0.873761,
+        "std": 0.000592
+      },
+      "spam_precision": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "spam_recall": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "spam_f1": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "multinomial_nb": {
+      "accuracy": {
+        "mean": 0.97364,
+        "std": 0.004285
+      },
+      "spam_precision": {
+        "mean": 0.997468,
+        "std": 0.005063
+      },
+      "spam_recall": {
+        "mean": 0.793132,
+        "std": 0.03032
+      },
+      "spam_f1": {
+        "mean": 0.883385,
+        "std": 0.020611
+      }
+    },
+    "logistic_regression": {
+      "accuracy": {
+        "mean": 0.983313,
+        "std": 0.001935
+      },
+      "spam_precision": {
+        "mean": 0.930206,
+        "std": 0.016092
+      },
+      "spam_recall": {
+        "mean": 0.938645,
+        "std": 0.011752
+      },
+      "spam_f1": {
+        "mean": 0.934254,
+        "std": 0.007398
+      }
+    }
+  },
+  "selected_model": "logistic_regression",
+  "held_out_test": {
+    "accuracy": 0.976789,
+    "spam_precision": 0.902256,
+    "spam_recall": 0.916031,
+    "spam_f1": 0.909091,
+    "confusion_matrix_labels": [
+      "ham",
+      "spam"
+    ],
+    "confusion_matrix": [
+      [
+        890,
+        13
+      ],
+      [
+        11,
+        120
+      ]
+    ]
+  },
+  "classification_report": "              precision    recall  f1-score   support\n\n         ham     0.9878    0.9856    0.9867       903\n        spam     0.9023    0.9160    0.9091       131\n\n    accuracy                         0.9768      1034\n   macro avg     0.9450    0.9508    0.9479      1034\nweighted avg     0.9770    0.9768    0.9769      1034\n",
+  "misclassified_example_count": 24,
+  "misclassified_examples": [
+    {
+      "masked_text": "Your daily text from me \u2013 a favour this time",
+      "actual": "ham",
+      "predicted": "spam"
+    },
+    {
+      "masked_text": "Want explicit SEX in 30 secs? Ring [PHONE] now! Costs 20p/min Gsex [ADDRESS] [POSTCODE]",
+      "actual": "spam",
+      "predicted": "ham"
+    },
+    {
+      "masked_text": "I am waiting for your call sir.",
+      "actual": "ham",
+      "predicted": "spam"
+    }
+  ]
+}
